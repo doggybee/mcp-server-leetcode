@@ -7,6 +7,10 @@
 
 A Model Context Protocol (MCP) server for LeetCode that enables AI assistants to access LeetCode problems, user information, and contest data.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/doggybee-mcp-server-leetcode).
+
 ## Features
 
 - 🚀 Fast access to LeetCode API
